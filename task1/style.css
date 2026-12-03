@@ -1,0 +1,205 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; 
+    scroll-padding-top: 4rem;
+}
+
+a {
+  color: inherit;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 160%;
+  color: #FFFFFF;
+  background: #292929;
+}
+
+img{
+  display: block;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  background: rgba(41, 41, 41, 0.9);
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 4rem;
+}
+
+.intro-photo {
+  width: 12rem;
+  height: 12rem;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.about_and_skills{
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.skill {
+  flex: 1 1 14rem;
+  padding: 1.25rem;
+  border: 1px solid #676767;
+  border-radius: 0.5rem;
+}
+
+.contact {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.project{
+  border: 1px solid #676767;
+  border-radius: 0.5rem;
+  flex: 1 1 14rem;
+  padding: 1.25rem;
+  background-image: url('assets/calendar.avif');
+  height:16rem;
+  width:16rem;
+  background-position: center;
+  background-size: cover;
+}
+
+.tictactoe{
+  border: 1px solid #676767;
+  border-radius: 0.5rem;
+  flex: 1 1 14rem;
+  padding: 1.25rem;
+  background-image: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('assets/tictactoe.jpg');
+  height:16rem;
+  width:16rem;
+  background-size: cover;
+  background-position: center;
+}
+
+.interest-list{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.interest3{
+  border: 1px solid #676767;
+  border-radius: 0.5rem;
+  flex: 1 1 14rem;
+  padding: 1.25rem;
+  background-image: url('assets/programming.jpg');
+  height:16rem;
+  width:16rem;
+  background-size: cover;
+  background-position: center;
+}
+
+.interest1{
+  border: 1px solid #676767;
+  border-radius: 0.5rem;
+  flex: 1 1 14rem;
+  padding: 1.25rem;
+  background-image: url('assets/rdr2.jpeg');
+  height:16rem;
+  background-position: center;
+  width:16rem;
+  background-size: cover;
+}
+
+.interest2{
+  border: 1px solid #676767;
+  border-radius: 0.5rem;
+  flex: 1 1 14rem;
+  padding: 1.25rem;
+  background-image: url('assets/jojo.jpg');
+  height:16rem;
+  background-position: center;
+  background-size: cover;
+  background-color: rgba(0, 0, 0, 0.25); /* Sets the dim level */
+  background-blend-mode: multiply;
+  width:16rem;
+  background-size: cover;
+}
+.logos{
+  display:flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.contact-icon {
+  width: 2rem;
+  height: 2rem;
+  margin: 0.5rem;
+}
+
+@media (max-width: 600px) {
+    html {
+        scroll-padding-top: 7rem;   /* the stacked navbar is taller */
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .nav-links {
+        gap: 1rem;
+    }
+
+    .intro {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 1rem;
+    }
+}
