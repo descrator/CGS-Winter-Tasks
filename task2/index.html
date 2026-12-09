@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Live Weather Viewer</title>
+    <meta charset="UTF-8">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="parent">
+        <div class="container">
+            <h1>Live Weather Viewer</h1>
+            <p>How would you like to view the weather?</p>
+            <br>
+            <form id="question">
+                <select id="way" name="way" required>
+                    <option value="" disabled selected>Select an option</option>
+                    <option value="liveLocation">Live Location</option>
+                    <option value="city">Entering your city</option>
+                </select>
+                <input type="submit" value="View Weather" class="submitButton">
+            </form>
+        </div>
+    </div>
+</body>
